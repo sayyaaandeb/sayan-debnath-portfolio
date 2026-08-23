@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-heading: 'Syne', 'Plus Jakarta Sans', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    --font-serif-accent: 'Cinzel', serif;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #0A0B0E;
+    color: #f1f5f9;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+  }
+
+  .font-serif-accent {
+    font-family: var(--font-serif-accent);
+  }
+}
+
+/* Atmospheric / Immersive Media Theme Utilities */
+.atmospheric-bg {
+  background-color: #0A0B0E;
+  background-image: 
+    radial-gradient(at 15% 15%, rgba(236, 72, 153, 0.12) 0px, transparent 45%),
+    radial-gradient(at 85% 25%, rgba(96, 165, 250, 0.1) 0px, transparent 50%),
+    radial-gradient(at 75% 85%, rgba(234, 179, 8, 0.08) 0px, transparent 40%),
+    radial-gradient(at 20% 80%, rgba(168, 85, 247, 0.08) 0px, transparent 45%);
+}
+
+.glass-atmospheric {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-atmospheric-hover {
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-atmospheric-hover:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.18);
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7), 0 0 25px rgba(236, 72, 153, 0.08);
+}
+
+.glass-panel {
+  background: rgba(14, 16, 24, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-luxury {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.7);
+}
+
+.atmospheric-title-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #fdf2f8 35%, #e0f2fe 70%, #fef3c7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #fef08a 0%, #eab308 50%, #ca8a04 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom Smooth Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0B0E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1c2030;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2e354f;
+}
+
+
